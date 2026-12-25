@@ -34,12 +34,13 @@ section{padding:48px 0;border-top:1px solid var(--linea)}
 .paginas{display:grid;gap:26px}
 .datos{display:grid;gap:30px}
 ul{padding-left:1.1em}li{margin:.35em 0}li::marker{color:var(--naranja)}
+.frases{display:grid;gap:32px;align-items:center}.frases p{margin-bottom:24px;max-width:26em}.frases small{display:block;margin-top:12px;font-size:1.1rem}
 .fin{text-align:center}.fin p{margin:0 auto 24px;max-width:30em}
 .enlace{color:inherit;font-weight:700;text-underline-offset:4px;display:inline-block;padding:10px;margin-top:12px}
 footer{padding-top:28px;padding-bottom:44px;border-top:1px solid var(--linea);font-size:1.08rem}
 footer a{color:inherit;display:inline-block;padding:8px 14px 8px 0}
 footer p{margin-top:12px}
-@media(min-width:760px){.inicio{grid-template-columns:1.05fr 1fr;gap:56px;padding:64px 0 72px}.paginas{grid-template-columns:repeat(3,1fr)}.datos{grid-template-columns:1.2fr 1fr;gap:64px}}
+@media(min-width:760px){.inicio{grid-template-columns:1.05fr 1fr;gap:56px;padding:64px 0 72px}.paginas{grid-template-columns:repeat(3,1fr)}.datos{grid-template-columns:1.2fr 1fr;gap:64px}.frases{grid-template-columns:1fr 1.1fr;gap:56px}}
 </style>
 </head>
 <body>
@@ -79,6 +80,16 @@ footer p{margin-top:12px}
     </div>
   </section>
 
+  <section class="frases" id="frases">
+    <div>
+      <h2>30 frases de inglés para la obra</h2>
+      <p>Seguridad, medidas, horario y pago. Cada frase trae cómo se dice, escrito como suena en español.</p>
+      <a class="boton" href="https://github.com/elmaestrodiaz/cuento/releases/latest/download/30-frases-de-ingles-para-la-obra.pdf">Descargar las frases</a>
+      <small>PDF de 2 hojas tamaño carta, listo para imprimir. Gratis.</small>
+    </div>
+    <img loading="lazy" src="frases.webp" width="1000" height="859" alt="Hoja con frases en inglés, su pronunciación y su significado; arriba, El Maestro Díaz y el Pequeño Compañero">
+  </section>
+
   <section class="fin">
     <h2>¿Conoces a alguien que trabaje en la obra?</h2>
     <p>Mándale el cuento para que lo lea en casa. Es la primera historia de un libro que estamos preparando.</p>
@@ -92,7 +103,7 @@ footer p{margin-top:12px}
   <a href="https://www.instagram.com/elmaestrodiaz.tv/">Instagram</a>
   <a href="https://www.facebook.com/elmaestrodiaz.tv">Facebook</a>
   <a href="https://www.tiktok.com/@elmaestrodiaz.tv">TikTok</a>
-  <p>© 2026 El Maestro Díaz. Puedes imprimirlo y compartirlo gratis; no se permite venderlo.</p>
+  <p>© 2026 El Maestro Díaz. Puedes imprimir y compartir todo gratis; no se permite venderlo.</p>
 </footer>
 <script>
 document.getElementById("wa").href = "https://wa.me/?text=" + encodeURIComponent("Un cuento gratis para leer con los niños: la historia de los que levantaron los rascacielos de Nueva York 🏗️ " + location.href.split(/[?#]/)[0]);
